@@ -1,0 +1,12 @@
+{
+  "name": "clinic-snake",
+  "version": "1.0.0",
+  "description": "8-Bit Clinic Snake E2E Test Suite",
+  "main": "verify_game.js",
+  "scripts": {
+    "test": "node verify_game.js"
+  },
+  "devDependencies": {
+    "puppeteer": "^22.0.0"
+  }
+}

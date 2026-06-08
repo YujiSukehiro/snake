@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8-Bit Clinic Snake</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <div id="top-bar">
+            <div class="hud-item">SCORE:<span id="hud-score">0000</span></div>
+            <div class="hud-title">CLINIC SNAKE</div>
+            <div class="hud-item">HI-SCORE:<span id="hud-hiscore">0000</span></div>
+        </div>
+        
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+        
+        <div id="ui-layer">
+            <div id="start-screen" class="screen">
+                <h2>CLINIC SNAKE</h2>
+                <p class="subtitle">PATIENT QUEUE SYSTEM v1.0</p>
+                <div class="high-score-box">
+                    <p>LOCAL HIGH RECORD: <span id="start-high-score">0</span></p>
+                </div>
+                <div id="start-leaderboard">
+                    <p class="leaderboard-title">TOP CLINIC OPERATORS</p>
+                    <ul id="leaderboard-list" class="leaderboard-list">
+                        <li>LOADING DATA...</li>
+                    </ul>
+                </div>
+                <p class="instructions">PRESS [SPACE] OR CLICK TO START</p>
+                <div class="blinking-cursor">_</div>
+            </div>
+
+            <div id="initials-screen" class="screen hidden">
+                <h2>NEW RECORD!</h2>
+                <p>PATIENTS SAVED: <span id="new-high-score-display">0</span></p>
+                <p>ENTER OPERATOR NAME:</p>
+                <input id="initials-input" type="text" maxlength="15" autocomplete="off" spellcheck="false" placeholder="NAME" />
+                <p class="sub-instruction">PRESS ENTER TO TRANSMIT</p>
+                <div id="upload-status"></div>
+            </div>
+
+            <div id="game-over-screen" class="screen hidden">
+                <h2>COLLISION DETECTED</h2>
+                <p class="cause-text">CRASHED! OPERATION OVER.</p>
+                <p>PATIENTS QUEUED: <span id="final-score">0</span></p>
+                <p>RECORD: <span id="game-over-high-score">0</span></p>
+                <p class="instructions" style="margin-top: 20px;">PRESS [SPACE] OR CLICK TO RESTART</p>
+                <div class="blinking-cursor">_</div>
+            </div>
+        </div>
+        <div class="scanlines"></div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
